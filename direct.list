@@ -1,2 +1,18 @@
 # Shared Surge / Stash classical rules. Do not add a policy suffix.
 DOMAIN,emby.killualin.ac.cn
+DOMAIN,api.open-meteo.com
+DOMAIN-SUFFIX,xiaohongshu.com
+DOMAIN-SUFFIX,bilibili.com
+DOMAIN-SUFFIX,collectui.pro
+DOMAIN-SUFFIX,qq.com
+DOMAIN-SUFFIX,portal.dida.com
+DOMAIN-SUFFIX,etczs.net
+DOMAIN-SUFFIX,115.com
+DOMAIN-SUFFIX,115cdn.com
+DOMAIN-SUFFIX,115cdn.net
+DOMAIN-SUFFIX,anxia.com
+DOMAIN-SUFFIX,115img.com
+DOMAIN-SUFFIX,quark.cn
+DOMAIN-SUFFIX,myquark.cn
+DOMAIN-SUFFIX,quark.sm.cn
+DOMAIN-SUFFIX,quarkpan.com

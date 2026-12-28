@@ -1,4 +1,3 @@
 # Shared Surge / Stash classical rules. Do not add a policy suffix.
-# Reserved .invalid placeholder; does not route real sites.
-# Add DOMAIN,example.com or DOMAIN-SUFFIX,example.com below.
-DOMAIN,proxy-rules-placeholder.invalid
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,track.pstmrk.it
